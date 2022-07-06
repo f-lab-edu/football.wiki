@@ -4,7 +4,7 @@
 
 ## 📌 사용 기술 스택
 - Java / Spring Boot / Gradle
-- JPA(예정)
+- JPA
 - MySQL / Redis
 - Docker
 - Elastic

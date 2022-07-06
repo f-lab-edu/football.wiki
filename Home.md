@@ -9,7 +9,8 @@
 - Docker
 - Elastic
 
-## 📌 ERD
+## 📌 ERD(미완성)
+![football_v 2](https://user-images.githubusercontent.com/77563468/177608728-d6613cc6-175f-4114-a26c-18d26089c056.png)
 
 ## 📌 Use Case
 ### User

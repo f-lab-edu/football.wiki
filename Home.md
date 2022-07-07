@@ -39,5 +39,7 @@
 - 채팅을 통해 매치와 관련된 커뮤니케이션을 할 수 있습니다.
 
 ## 📌 Trouble Shooting
+- Spring Security & Jwt 적용
+<br>[상세설명]()
 
 ## 📌 API 명세(작성 예정)

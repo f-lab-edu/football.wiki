@@ -10,7 +10,7 @@
 - Elastic
 
 ## 📌 ERD(미완성)
-![football_v 2](https://user-images.githubusercontent.com/77563468/177608728-d6613cc6-175f-4114-a26c-18d26089c056.png)
+![football_v 3 0](https://user-images.githubusercontent.com/77563468/177986131-0d1b82a5-fa47-4151-a16b-b14e6714f0ba.png)
 
 ## 📌 Use Case
 ### User

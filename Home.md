@@ -16,6 +16,6 @@
 > 상세설명 페이지로 이동하기를 원하신다면 [링크](https://github.com/f-lab-edu/football/wiki/Use-Case)를 클릭하세요.
 
 ## 📌 Trouble Shooting
-> 상세설명 페이지로 이동하기를 원하신다면 [링크](https://github.com/f-lab-edu/football/wiki/Trouble Shooting)를 클릭하세요.
+> 상세설명 페이지로 이동하기를 원하신다면 [링크](https://github.com/f-lab-edu/football/wiki/Trouble-Shooting)를 클릭하세요.
 
 ## 📌 API 명세(작성 예정)

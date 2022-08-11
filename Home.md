@@ -13,6 +13,7 @@
 ![football_add_chat](https://user-images.githubusercontent.com/77563468/179156877-057c161e-eab5-4d0f-afdf-554781360aa8.png)
 
 ## 📌 Use Case
+> 상세설명 페이지로 이동하기를 원하신다면 [링크](https://github.com/f-lab-edu/football/wiki/Use-Case)를 클릭하세요.
 
 ### User
 - 사용자는 회원가입, 로그인, 로그아웃을 할 수 있습니다.
@@ -46,6 +47,9 @@
 - 채팅방에 접속하지 않은 상태의 사용자에겐 새로 생겨난 메시지에 대한 푸시 알림을 전송한다.
 
 ## 📌 Trouble Shooting
+> 상세설명 페이지로 이동하기를 원하신다면 [링크](https://github.com/f-lab-edu/football/wiki/Trouble Shooting)를 클릭하세요.
+
+
 - Spring Security를 통한 효과적인 인증, 인가 처리
 <br>[상세설명](https://velog.io/@kimcno3/Spring-Security%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%ED%9A%A8%EA%B3%BC%EC%A0%81%EC%9D%B8-%EC%9D%B8%EC%A6%9D-%EC%9D%B8%EA%B0%80-%EC%B2%98%EB%A6%AC)
 

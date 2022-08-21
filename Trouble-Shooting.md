@@ -38,8 +38,8 @@
 > 블로그 글로 이동을 원하시면 [링크](https://velog.io/@kimcno3/AuthenticationPrincipal%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%ED%9A%8C%EC%9B%90-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)를 클릭하세요.
 <br>
 
-**📌 JPA를 활용한 객체 지향적인 설계를 위한 고민**(작성 예정)
-> 블로그 글로 이동을 원하시면 [링크]()를 클릭하세요.
+**📌 JPA를 활용한 객체 지향적인 설계를 위한 고민**
+> 블로그 글로 이동을 원하시면 [링크](https://velog.io/@kimcno3/JPA%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EA%B0%9D%EC%B2%B4-%EC%A7%80%ED%96%A5%EC%A0%81%EC%9D%B8-%EC%84%A4%EA%B3%84%EB%A5%BC-%EC%9C%84%ED%95%9C-%EA%B3%A0%EB%AF%BC)를 클릭하세요.
 <br>
 
 **📌 N+1 쿼리 문제 해결을 위한 고민**

@@ -16,6 +16,10 @@
 > 블로그 글로 이동을 원하시면 [링크](https://velog.io/@kimcno3/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-2-%EB%A9%80%ED%8B%B0-%EB%AA%A8%EB%93%88-%EA%B5%AC%EC%A1%B0%EB%A5%BC-%ED%86%B5%ED%95%9C-%EC%84%9C%EB%B9%84%EC%8A%A4-%EB%8B%A8%EC%9C%84-%EC%84%9C%EB%B2%84-%EA%B5%AC%EB%B6%84)를 클릭하세요.
 <br>
 
+**📌 Github Actions를 활용한 CI/CD 구조 설계**(작성 예정)
+> 블로그 글로 이동을 원하시면 [링크]()를 클릭하세요.
+<br>
+
 ## 📌 기타 트러블 슈팅
 
 **📌 웹소켓를 직접 활용한 채팅 서비스 구현**(작성 예정)

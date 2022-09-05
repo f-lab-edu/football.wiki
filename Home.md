@@ -11,7 +11,7 @@
 - AWS
 - Github Actions(예정)
 
-## 📌 ERD(미완성)
+## 📌 ERD
 ![football_add_chat](https://user-images.githubusercontent.com/77563468/179156877-057c161e-eab5-4d0f-afdf-554781360aa8.png)
 
 ## 📌 Use Case

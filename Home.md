@@ -5,9 +5,11 @@
 ## 📌 사용 기술 스택
 - Java / Spring Boot / Gradle
 - JPA
-- MySQL / Redis
-- Docker
-- Elastic
+- MySQL / Redis / Flyway
+- Docker / Docker-compose
+- Elasticsearch
+- AWS
+- Github Actions(예정)
 
 ## 📌 ERD(미완성)
 ![football_add_chat](https://user-images.githubusercontent.com/77563468/179156877-057c161e-eab5-4d0f-afdf-554781360aa8.png)

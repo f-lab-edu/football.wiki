@@ -63,8 +63,8 @@
 > 블로그 글로 이동을 원하시면 [링크](https://github.com/kimcno3/resume/blob/main/portfolio/project3/troubleShooting/6_multiModule.md)를 클릭하세요.
 
 
-**Github Actions를 활용한 CI/CD 구조 설계**(작성 예정)
-> 블로그 글로 이동을 원하시면 [링크]()를 클릭하세요.
+**Github Actions를 활용한 CI/CD 구조 설계**
+> 블로그 글로 이동을 원하시면 [링크](https://github.com/kimcno3/resume/blob/main/portfolio/project3/troubleShooting/7_cicd.md)를 클릭하세요.
 
 
 ### 📌 기타 트러블 슈팅

@@ -47,17 +47,11 @@
 ## 📌 Trouble Shooting
 ### 📌 핵심 트러블 슈팅
 
+**Scale Out을 고려한 아키텍처 설계**(작성 예정)
+> 블로그 글로 이동을 원하시면 [링크]()를 클릭하세요.
+
 **AWS를 활용한 배포 환경 구성**(작성 예정)
 > 블로그 글로 이동을 원하시면 [링크]()를 클릭하세요.
-
-
-**확장 가능성을 고려한 아키텍처 설계**(작성 예정)
-> 블로그 글로 이동을 원하시면 [링크]()를 클릭하세요.
-
-
-**Redis Cluster와 Replication 구조를 통한 분산 저장이 가능한 설계 구현**
-> 블로그 글로 이동을 원하시면 [링크](https://github.com/kimcno3/resume/blob/main/portfolio/project3/troubleShooting/8_redisclusterAndReplication.md)를 클릭하세요.
-
 
 **멀티 모듈 구조를 통한 서비스 단위 서버 구분**
 > 블로그 글로 이동을 원하시면 [링크](https://github.com/kimcno3/resume/blob/main/portfolio/project3/troubleShooting/6_multiModule.md)를 클릭하세요.
@@ -71,6 +65,10 @@
 
 **환경에 따른 application.yml 파일 구분**(작성 예정)
 > 블로그 글로 이동을 원하시면 [링크]()를 클릭하세요.
+
+
+**Redis Cluster와 Replication 구조를 통한 분산 저장이 가능한 설계 구현**
+> 블로그 글로 이동을 원하시면 [링크](https://github.com/kimcno3/resume/blob/main/portfolio/project3/troubleShooting/8_redisclusterAndReplication.md)를 클릭하세요.
 
 
 **웹소켓를 직접 활용한 채팅 서비스 구현**(작성 예정)

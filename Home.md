@@ -55,8 +55,8 @@
 > 블로그 글로 이동을 원하시면 [링크]()를 클릭하세요.
 
 
-**Redis Cluster와 Replication 구조를 통한 분산 저장이 가능한 설계 구현**(작성 예정)
-> 블로그 글로 이동을 원하시면 [링크]()를 클릭하세요.
+**Redis Cluster와 Replication 구조를 통한 분산 저장이 가능한 설계 구현**
+> 블로그 글로 이동을 원하시면 [링크](https://github.com/kimcno3/resume/blob/main/portfolio/project3/troubleShooting/8_redisclusterAndReplication.md)를 클릭하세요.
 
 
 **멀티 모듈 구조를 통한 서비스 단위 서버 구분**

@@ -52,7 +52,7 @@ football 프로젝트는 소속팀이 없더라도 원하는 장소, 시간에 �
 - 충전된 캐시가 부족하면 알림 메시지와 함께 캐시 충전 페이지로 이동합니다.
 
 ## 📌 Trouble Shooting
-### # 핵심 트러블 슈팅
+### ☑️ 핵심 트러블 슈팅
 **Scale Out을 고려한 아키텍처 설계**
 > ➡️ [상세설명](https://kimcno3.github.io/f-lab/2022/09/19/Scale-Out%EC%9D%84-%EA%B3%A0%EB%A0%A4%ED%95%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%A4%EA%B3%84.html)
 
@@ -67,7 +67,7 @@ football 프로젝트는 소속팀이 없더라도 원하는 장소, 시간에 �
 > ➡️ [상세설명](https://kimcno3.github.io/f-lab/2022/09/13/Github-Actions%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-CI-CD.html)
 
 
-### # 기타 트러블 슈팅
+### ☑️ 기타 트러블 슈팅
 **환경에 따른 application.yml 파일 구분**
 > ➡️ [상세설명](https://kimcno3.github.io/f-lab/2022/09/20/%ED%99%98%EA%B2%BD%EC%97%90-%EB%94%B0%EB%A5%B8-application.yml-%ED%8C%8C%EC%9D%BC-%EA%B5%AC%EB%B6%84.html)
 

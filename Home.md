@@ -14,6 +14,9 @@ football 프로젝트는 소속팀이 없더라도 원하는 장소, 시간에 �
 ## 📌 ERD
 ![football_add_chat](https://user-images.githubusercontent.com/77563468/179156877-057c161e-eab5-4d0f-afdf-554781360aa8.png)
 
+## 📌 프로젝트 전체 구성도
+<img width="100%" height="100%" alt="스크린샷 2022-09-23 오전 4 18 57" src="https://user-images.githubusercontent.com/77563468/191832885-7bf9e849-e8c0-4312-9219-ab482ece3100.png">
+
 ## 📌 아키텍처 설계 도안
 ![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fc85a877e-0c52-46c1-8f05-2db2a4db3104%2Farchitecture.drawio.png?table=block&id=dad3c153-f821-402a-a19c-ded9cec0e9a3&spaceId=74818e1f-1cd4-4adc-ae94-8afb88b31553&width=2000&userId=2f0da12b-1a66-4b50-bcbe-b24c58210e93&cache=v2) 
 

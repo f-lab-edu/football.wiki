@@ -21,7 +21,7 @@
 
 
 ## 📌 프로젝트 전체 구성도
-<img width="100%" height="100%" alt="스크린샷 2022-09-23 오후 7 01 50" src="https://user-images.githubusercontent.com/77563468/191937498-8624411f-4481-4f2c-a930-3494e407d2dd.png">
+<img width="100%" height="100%" alt="스크린샷 2022-09-24 오전 2 09 25" src="https://user-images.githubusercontent.com/77563468/192015356-c87b76f5-933b-43a3-8a8c-24d55f563b36.png">
 
 
 ### 📎 다른 설계 도안이 궁금하다면?

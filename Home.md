@@ -31,7 +31,7 @@
 
 - **AWS 인프라스트럭처 도안** 
 
-  ➡️ [링크](https://github.com/f-lab-edu/football/wiki/Application-Architecture)로 이동해주세요.
+  ➡️ [링크](https://github.com/f-lab-edu/football/wiki/AWS-InfraStructure)로 이동해주세요.
 
 ## 📌 ERD
 ![football_add_chat](https://user-images.githubusercontent.com/77563468/179156877-057c161e-eab5-4d0f-afdf-554781360aa8.png)

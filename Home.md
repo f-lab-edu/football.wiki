@@ -22,7 +22,7 @@
 <img width="100%" height="100%" alt="스크린샷 2022-09-24 오전 2 09 25" src="https://user-images.githubusercontent.com/77563468/192015356-c87b76f5-933b-43a3-8a8c-24d55f563b36.png">
 
 
-### ‼️ 다른 설계 도안이 궁금하다면?
+### 📎 다른 설계 도안이 궁금하다면?
 - **아키텍처 설계 도안** 
 
   ➡️ [링크](https://github.com/f-lab-edu/football/wiki/Application-Architecture)로 이동해주세요.

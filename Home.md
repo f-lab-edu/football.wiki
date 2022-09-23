@@ -16,11 +16,11 @@
 - Github Flow / Github Actions
 
 ## 📌 프로젝트 주요 관심사
-- 아키텍처 설계 단계부터 확장 가능성을 고려해 Scale Out이 가능한 구조로 설계하기 위해 노력했습니다.
-- API 서버와 채팅 서버를 독립적인 프로세스로 동작하도록 구성해 효율적으로 리소스가 분리되어 관리되도록 노력했습니다.
-- AWS을 이용해 원격 서버에 배포 환경을 구성하기 위해 고민했습니다.
-- Github Acions를 활용해 CI/CD를 구성해 자동화된 빌드 및 배포가 가능하도록 노력했습니다.
-- JPA를 활용해 쿼리문 의존적인 코드에서 벗어나 객체 페러다임에 맞춘 코드를 작성하기 위해 노력했습니다.
+- 아키텍처 설계 단계부터 확장 가능성을 고려해 Scale Out이 가능한 구조로 설계하기 위해 고민했습니다.
+- OOP의 특징과 장점을 최대한 활용할 수 있는 코드를 작성하기 위해 노력했습니다.
+- 기술 도입에 있어 명확한 근거와 이유를 가지며 해당 기술에 대한 깊은 이해를 바탕으로 활용하기 위해 노력했습니다. 
+- 반복적인 작업은 자동화 구조를 통해 해결하고 업무의 효율성을 높이기 위해 노력했습니다.
+
 
 ## 📌 프로젝트 전체 구성도
 <img width="100%" height="100%" alt="스크린샷 2022-09-23 오전 4 18 57" src="https://user-images.githubusercontent.com/77563468/191832885-7bf9e849-e8c0-4312-9219-ab482ece3100.png">
@@ -38,9 +38,11 @@
 ![football_add_chat](https://user-images.githubusercontent.com/77563468/179156877-057c161e-eab5-4d0f-afdf-554781360aa8.png)
 
 ## 📌 Use Case
-➡️ [상세 설명](https://github.com/f-lab-edu/football/wiki/Use-Case)
+> [상세 설명](https://github.com/f-lab-edu/football/wiki/Use-Case) 페이지로 이동해주세요
 
 ## 📌 Trouble Shooting
+> 모든 트러블 슈팅 내용이 궁금하다면! [링크](https://github.com/f-lab-edu/football/wiki/Trouble-Shooting)로 이동해주세요.
+
 ### 📎 핵심 트러블 슈팅
 - **Scale Out을 고려한 아키텍처 설계** ➡️ [상세설명](https://kimcno3.github.io/f-lab/2022/09/19/Scale-Out%EC%9D%84-%EA%B3%A0%EB%A0%A4%ED%95%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%A4%EA%B3%84.html)
 
@@ -52,4 +54,3 @@
 
 - **JPA를 활용한 객체 지향적인 설계를 위한 고민** ➡️ [상세설명](https://kimcno3.github.io/f-lab/2022/08/19/JPA%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EA%B0%9D%EC%B2%B4-%EC%A7%80%ED%96%A5%EC%A0%81%EC%9D%B8-%EC%84%A4%EA%B3%84%EB%A5%BC-%EC%9C%84%ED%95%9C-%EA%B3%A0%EB%AF%BC.html)
 
-> 모든 트러블 슈팅 내용이 궁금하다면 [링크](https://github.com/f-lab-edu/football/wiki/Trouble-Shooting)로 이동해주세요.

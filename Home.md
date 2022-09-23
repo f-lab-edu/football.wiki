@@ -1,5 +1,3 @@
-# ⚽️ footall
-
 ## 📌 서비스 설명
 **football 프로젝트**는 소속팀이 없더라도 원하는 장소, 시간에 축구나 풋살 경기를 진행할 수 있도록 경기를 매칭해주는 서비스입니다. 
 
@@ -24,7 +22,7 @@
 <img width="100%" height="100%" alt="스크린샷 2022-09-24 오전 2 09 25" src="https://user-images.githubusercontent.com/77563468/192015356-c87b76f5-933b-43a3-8a8c-24d55f563b36.png">
 
 
-### 📎 다른 설계 도안이 궁금하다면?
+### ‼️ 다른 설계 도안이 궁금하다면?
 - **아키텍처 설계 도안** 
 
   ➡️ [링크](https://github.com/f-lab-edu/football/wiki/Application-Architecture)로 이동해주세요.

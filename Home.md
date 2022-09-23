@@ -4,25 +4,29 @@ football 프로젝트는 소속팀이 없더라도 원하는 장소, 시간에 �
 
 ## 📌 사용 기술 스택
 - Java / Spring Boot / Gradle
-- JPA
-- MySQL / Redis / Flyway
-- Docker / Docker-compose
+- JPA / MySQL / Flyway / Redis
 - Elasticsearch
+- Docker
 - AWS
-- Github Actions
+- Git Flow / Github Actions
 
-## 📌 ERD
-![football_add_chat](https://user-images.githubusercontent.com/77563468/179156877-057c161e-eab5-4d0f-afdf-554781360aa8.png)
+## 📌 프로젝트 주요 관심사
+- 아키텍처 설계 단계부터 확장 가능성을 고려해 Scale Out이 가능한 구조로 설계하기 위해 노력했습니다.
+- AWS을 이용해 원격 서버에 배포 환경을 구성하기 위해 고민했습니다.
+- Github Acions를 활용해 CI/CD를 구성해 자동화된 빌드 및 배포가 가능하도록 노력했습니다.
+- JPA를 활용해 쿼리문 의존적인 코드에서 벗어나 객체 페러다임에 맞춘 코드를 작성하기 위해 노력했습니다.
 
 ## 📌 프로젝트 전체 구성도
 <img width="100%" height="100%" alt="스크린샷 2022-09-23 오전 4 18 57" src="https://user-images.githubusercontent.com/77563468/191832885-7bf9e849-e8c0-4312-9219-ab482ece3100.png">
 
-## 📌 아키텍처 설계 도안
-![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fc85a877e-0c52-46c1-8f05-2db2a4db3104%2Farchitecture.drawio.png?table=block&id=dad3c153-f821-402a-a19c-ded9cec0e9a3&spaceId=74818e1f-1cd4-4adc-ae94-8afb88b31553&width=2000&userId=2f0da12b-1a66-4b50-bcbe-b24c58210e93&cache=v2) 
+### 아키텍처 설계 도안
+> ➡️ [링크]()
 
-## 📌 AWS 인프라스트럭처 도안
-![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F0b669989-50c9-407f-a008-da2d1756969b%2Ffootball_aws.drawio.png?table=block&id=e2c95397-723e-4ec5-84b9-8631e1ea5b1c&spaceId=74818e1f-1cd4-4adc-ae94-8afb88b31553&width=2000&userId=2f0da12b-1a66-4b50-bcbe-b24c58210e93&cache=v2)
+### AWS 인프라스트럭처 도안
+> ➡️ [링크]()
 
+## 📌 ERD
+![football_add_chat](https://user-images.githubusercontent.com/77563468/179156877-057c161e-eab5-4d0f-afdf-554781360aa8.png)
 
 ## 📌 Use Case
 **User**

@@ -1,1 +1,2 @@
-## 
+## 📌 AWS 인프라스트럭처 도안
+![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F0b669989-50c9-407f-a008-da2d1756969b%2Ffootball_aws.drawio.png?table=block&id=e2c95397-723e-4ec5-84b9-8631e1ea5b1c&spaceId=74818e1f-1cd4-4adc-ae94-8afb88b31553&width=2000&userId=2f0da12b-1a66-4b50-bcbe-b24c58210e93&cache=v2)

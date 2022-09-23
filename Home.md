@@ -36,7 +36,7 @@
 ![football_add_chat](https://user-images.githubusercontent.com/77563468/179156877-057c161e-eab5-4d0f-afdf-554781360aa8.png)
 
 ## 📌 Use Case
-> [상세 설명](https://github.com/f-lab-edu/football/wiki/Use-Case)페이지 이동을 원하시면 클릭하세요.
+>  ➡️ [상세 설명](https://github.com/f-lab-edu/football/wiki/Use-Case)
 
 ## 📌 Trouble Shooting
 ### ☑️ 핵심 트러블 슈팅

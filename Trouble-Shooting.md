@@ -1,5 +1,4 @@
-## 📌 트러블 슈팅
-### 📎 핵심 트러블 슈팅
+### 📌 핵심 트러블 슈팅
 **Scale Out을 고려한 아키텍처 설계**
 > ➡️ [상세설명](https://kimcno3.github.io/f-lab/2022/09/19/Scale-Out%EC%9D%84-%EA%B3%A0%EB%A0%A4%ED%95%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%A4%EA%B3%84.html)
 
@@ -17,7 +16,7 @@
 **JPA를 활용한 객체 지향적인 설계를 위한 고민**
 > ➡️ [상세설명](https://kimcno3.github.io/f-lab/2022/08/19/JPA%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EA%B0%9D%EC%B2%B4-%EC%A7%80%ED%96%A5%EC%A0%81%EC%9D%B8-%EC%84%A4%EA%B3%84%EB%A5%BC-%EC%9C%84%ED%95%9C-%EA%B3%A0%EB%AF%BC.html)
 
-### 📎 기타 트러블 슈팅
+### 📌 기타 트러블 슈팅
 **환경에 따른 application.yml 파일 구분**
 > ➡️ [상세설명](https://kimcno3.github.io/f-lab/2022/09/20/%ED%99%98%EA%B2%BD%EC%97%90-%EB%94%B0%EB%A5%B8-application.yml-%ED%8C%8C%EC%9D%BC-%EA%B5%AC%EB%B6%84.html)
 

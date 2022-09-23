@@ -52,4 +52,4 @@
 
 - **JPA를 활용한 객체 지향적인 설계를 위한 고민** ➡️ [상세설명](https://kimcno3.github.io/f-lab/2022/08/19/JPA%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EA%B0%9D%EC%B2%B4-%EC%A7%80%ED%96%A5%EC%A0%81%EC%9D%B8-%EC%84%A4%EA%B3%84%EB%A5%BC-%EC%9C%84%ED%95%9C-%EA%B3%A0%EB%AF%BC.html)
 
-> 그 외 다른 트러블 슈팅 내용이 궁금하다면 [링크](https://github.com/f-lab-edu/football/wiki/Trouble-Shooting)로 이동해주세요.
+> 모든 트러블 슈팅 내용이 궁금하다면 [링크](https://github.com/f-lab-edu/football/wiki/Trouble-Shooting)로 이동해주세요.

@@ -39,4 +39,4 @@
 >  ➡️ [상세 설명](https://github.com/f-lab-edu/football/wiki/Use-Case)
 
 ## 📌 Trouble Shooting
-> ➡️ [상세 설명]
+> ➡️ [상세 설명](https://github.com/f-lab-edu/football/wiki/Trouble-Shooting)

@@ -55,3 +55,6 @@
 
 **N+1 쿼리 문제 해결을 위한 고민**
 > ➡️ [상세설명](https://kimcno3.github.io/f-lab/2022/08/20/N+1-%EC%BF%BC%EB%A6%AC-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0%EC%9D%84-%EC%9C%84%ED%95%9C-%EA%B3%A0%EB%AF%BC.html)
+
+**Setter를 사용하지 않고 환경변수 호출을 위한 고민**
+> ➡️ [상세설명](https://kimcno3.github.io/f-lab/2022/10/12/Setter%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%98%EC%A7%80-%EC%95%8A%EA%B3%A0-%ED%99%98%EA%B2%BD%EB%B3%80%EC%88%98-%ED%98%B8%EC%B6%9C%EC%9D%84-%EC%9C%84%ED%95%9C-%EA%B3%A0%EB%AF%BC.html)

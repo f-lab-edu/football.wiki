@@ -1,60 +1,60 @@
 ### 📌 핵심 트러블 슈팅
 **Scale Out을 고려한 아키텍처 설계**
-> ➡️ [상세설명](https://kimcno3.github.io/f-lab/2022/09/19/Scale-Out%EC%9D%84-%EA%B3%A0%EB%A0%A4%ED%95%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%A4%EA%B3%84.html)
+> ➡️ [상세설명](https://kimcno3.github.io/posts/Scale-Out%EC%9D%84-%EA%B3%A0%EB%A0%A4%ED%95%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%A4%EA%B3%84/)
 
 **AWS를 활용한 배포 환경 구성**
-> ➡️ [상세설명](https://kimcno3.github.io/f-lab/2022/09/20/AWS%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EB%B0%B0%ED%8F%AC-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%84%B1.html)
+> ➡️ [상세설명](https://kimcno3.github.io/posts/AWS%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EB%B0%B0%ED%8F%AC-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%84%B1/)
 
 **멀티 모듈 구조를 통한 서비스 단위 서버 구분**
-> ➡️ [상세설명](https://kimcno3.github.io/f-lab/2022/09/12/%EB%A9%80%ED%8B%B0-%EB%AA%A8%EB%93%88-%EA%B5%AC%EC%A1%B0%EB%A5%BC-%ED%86%B5%ED%95%9C-%EC%84%9C%EB%B9%84%EC%8A%A4-%EB%8B%A8%EC%9C%84-%EC%84%9C%EB%B2%84-%EA%B5%AC%EB%B6%84.html)
+> ➡️ [상세설명](https://kimcno3.github.io/posts/%EB%A9%80%ED%8B%B0-%EB%AA%A8%EB%93%88-%EA%B5%AC%EC%A1%B0%EB%A5%BC-%ED%86%B5%ED%95%9C-%EC%84%9C%EB%B9%84%EC%8A%A4-%EB%8B%A8%EC%9C%84-%EC%84%9C%EB%B2%84-%EA%B5%AC%EB%B6%84/)
 
 
 **Github Actions를 활용한 CI/CD 구조 설계**
-> ➡️ [상세설명](https://kimcno3.github.io/f-lab/2022/09/13/Github-Actions%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-CI-CD.html)
+> ➡️ [상세설명](https://kimcno3.github.io/posts/Github-Actions%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-CI-CD/)
 
 
 **JPA를 활용한 객체 지향적인 설계를 위한 고민**
-> ➡️ [상세설명](https://kimcno3.github.io/f-lab/2022/08/19/JPA%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EA%B0%9D%EC%B2%B4-%EC%A7%80%ED%96%A5%EC%A0%81%EC%9D%B8-%EC%84%A4%EA%B3%84%EB%A5%BC-%EC%9C%84%ED%95%9C-%EA%B3%A0%EB%AF%BC.html)
+> ➡️ [상세설명](https://kimcno3.github.io/posts/JPA%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EA%B0%9D%EC%B2%B4-%EC%A7%80%ED%96%A5%EC%A0%81%EC%9D%B8-%EC%84%A4%EA%B3%84%EB%A5%BC-%EC%9C%84%ED%95%9C-%EA%B3%A0%EB%AF%BC/)
 
 ### 📌 기타 트러블 슈팅
 **환경에 따른 application.yml 파일 구분**
-> ➡️ [상세설명](https://kimcno3.github.io/f-lab/2022/09/20/%ED%99%98%EA%B2%BD%EC%97%90-%EB%94%B0%EB%A5%B8-application.yml-%ED%8C%8C%EC%9D%BC-%EA%B5%AC%EB%B6%84.html)
+> ➡️ [상세설명](https://kimcno3.github.io/posts/%ED%99%98%EA%B2%BD%EC%97%90-%EB%94%B0%EB%A5%B8-application.yml-%ED%8C%8C%EC%9D%BC-%EA%B5%AC%EB%B6%84/)
 
 
 **Redis Cluster와 Replication 구조를 통한 분산 저장이 가능한 설계 구현**
-> ➡️ [상세설명](https://kimcno3.github.io/f-lab/2022/09/10/Redis-Cluster%EC%99%80-Replication-%EA%B5%AC%EC%A1%B0%EB%A5%BC-%ED%86%B5%ED%95%9C-%EB%B6%84%EC%82%B0-%EC%A0%80%EC%9E%A5%EC%9D%B4-%EA%B0%80%EB%8A%A5%ED%95%9C-%EC%84%A4%EA%B3%84-%EA%B5%AC%ED%98%84.html)
+> ➡️ [상세설명](https://kimcno3.github.io/posts/Redis-Cluster%EC%99%80-Replication-%EA%B5%AC%EC%A1%B0%EB%A5%BC-%ED%86%B5%ED%95%9C-%EB%B6%84%EC%82%B0-%EC%A0%80%EC%9E%A5%EC%9D%B4-%EA%B0%80%EB%8A%A5%ED%95%9C-%EC%84%A4%EA%B3%84-%EA%B5%AC%ED%98%84/)
 
 
 **웹소켓을 직접 활용한 채팅 서비스 구현**
-> ➡️ [상세설명](https://kimcno3.github.io/f-lab/2022/09/19/%EC%9B%B9%EC%86%8C%EC%BC%93%EC%9D%84-%EC%A7%81%EC%A0%91-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%B1%84%ED%8C%85-%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B5%AC%ED%98%84.html)
+> ➡️ [상세설명](https://kimcno3.github.io/posts/%EC%9B%B9%EC%86%8C%EC%BC%93%EC%9D%84-%EC%A7%81%EC%A0%91-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%B1%84%ED%8C%85-%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B5%AC%ED%98%84/)
 
 
 **비동기 방식으로 처리되는 메시지 및 푸시알림 전송 로직 구현**
-> ➡️ [상세설명](https://kimcno3.github.io/f-lab/2022/09/19/%EB%B9%84%EB%8F%99%EA%B8%B0-%EB%B0%A9%EC%8B%9D%EC%9C%BC%EB%A1%9C-%EC%B2%98%EB%A6%AC%EB%90%98%EB%8A%94-%EB%A9%94%EC%8B%9C%EC%A7%80-%EB%B0%8F-%ED%91%B8%EC%8B%9C%EC%95%8C%EB%A6%BC-%EC%A0%84%EC%86%A1-%EB%A1%9C%EC%A7%81-%EA%B5%AC%ED%98%84.html)
+> ➡️ [상세설명](https://kimcno3.github.io/posts/%EB%B9%84%EB%8F%99%EA%B8%B0-%EB%B0%A9%EC%8B%9D%EC%9C%BC%EB%A1%9C-%EC%B2%98%EB%A6%AC%EB%90%98%EB%8A%94-%EB%A9%94%EC%8B%9C%EC%A7%80-%EB%B0%8F-%ED%91%B8%EC%8B%9C%EC%95%8C%EB%A6%BC-%EC%A0%84%EC%86%A1-%EB%A1%9C%EC%A7%81-%EA%B5%AC%ED%98%84/)
 
 
 **지속적인 Health Check를 활용해 접속 가능 서버 확인이 가능한 설계 구현**
-> ➡️ [상세설명](https://kimcno3.github.io/f-lab/2022/09/19/%EC%A7%80%EC%86%8D%EC%A0%81%EC%9D%B8-Health-Check%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%B4-%EC%A0%91%EC%86%8D-%EA%B0%80%EB%8A%A5-%EC%84%9C%EB%B2%84-%ED%99%95%EC%9D%B8%EC%9D%B4-%EA%B0%80%EB%8A%A5%ED%95%9C-%EC%84%A4%EA%B3%84-%EA%B5%AC%ED%98%84.html)
+> ➡️ [상세설명](https://kimcno3.github.io/posts/%EC%A7%80%EC%86%8D%EC%A0%81%EC%9D%B8-Health-Check%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%B4-%EC%A0%91%EC%86%8D-%EA%B0%80%EB%8A%A5-%EC%84%9C%EB%B2%84-%ED%99%95%EC%9D%B8%EC%9D%B4-%EA%B0%80%EB%8A%A5%ED%95%9C-%EC%84%A4%EA%B3%84-%EA%B5%AC%ED%98%84/)
 
 
 **Redis의 특징을 고려해 접속 가능한 최우선 웹소켓 선정 방식 구현**
-> ➡️ [상세설명](https://kimcno3.github.io/f-lab/2022/09/20/Redis%EC%9D%98-%ED%8A%B9%EC%A7%95%EC%9D%84-%EA%B3%A0%EB%A0%A4%ED%95%B4-%EC%A0%91%EC%86%8D-%EA%B0%80%EB%8A%A5%ED%95%9C-%EC%B5%9C%EC%9A%B0%EC%84%A0-%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%84%A0%EC%A0%95-%EB%B0%A9%EC%8B%9D-%EA%B5%AC%ED%98%84.html)
+> ➡️ [상세설명](https://kimcno3.github.io/posts/Redis%EC%9D%98-%ED%8A%B9%EC%A7%95%EC%9D%84-%EA%B3%A0%EB%A0%A4%ED%95%B4-%EC%A0%91%EC%86%8D-%EA%B0%80%EB%8A%A5%ED%95%9C-%EC%B5%9C%EC%9A%B0%EC%84%A0-%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%84%A0%EC%A0%95-%EB%B0%A9%EC%8B%9D-%EA%B5%AC%ED%98%84/)
 
 
 **Spring Security를 활용한 인증, 인가 처리 로직 구현**
-> ➡️ [상세설명](https://kimcno3.github.io/f-lab/2022/08/15/Spring-Security%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%9D%B8%EC%A6%9D,-%EC%9D%B8%EA%B0%80-%EC%B2%98%EB%A6%AC-%EB%A1%9C%EC%A7%81-%EA%B5%AC%ED%98%84.html)
+> ➡️ [상세설명](https://kimcno3.github.io/posts/Spring-Security%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%9D%B8%EC%A6%9D,-%EC%9D%B8%EA%B0%80-%EC%B2%98%EB%A6%AC-%EB%A1%9C%EC%A7%81-%EA%B5%AC%ED%98%84/)
 
 
 **Jwt Token에 담길 사용자 정보에 대한 결정과 표준에 대한 이해**
-> ➡️ [상세설명](https://kimcno3.github.io/f-lab/2022/08/17/Jwt-Token%EC%97%90-%EB%8B%B4%EA%B8%B8-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A0%95%EB%B3%B4%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B2%B0%EC%A0%95%EA%B3%BC-%ED%91%9C%EC%A4%80%EC%97%90-%EB%8C%80%ED%95%9C-%EC%9D%B4%ED%95%B4.html)
+> ➡️ [상세설명](https://kimcno3.github.io/posts/Jwt-Token%EC%97%90-%EB%8B%B4%EA%B8%B8-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A0%95%EB%B3%B4%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B2%B0%EC%A0%95%EA%B3%BC-%ED%91%9C%EC%A4%80%EC%97%90-%EB%8C%80%ED%95%9C-%EC%9D%B4%ED%95%B4/)
 
 
 **@AuthenticationPrincipal을 통한 편리한 로그인 회원 정보 조회 기능 활용**
-> ➡️ [상세설명](https://kimcno3.github.io/f-lab/2022/08/18/@AuthenticationPrincipal%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%ED%9A%8C%EC%9B%90-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C.html)
+> ➡️ [상세설명](https://kimcno3.github.io/posts/@AuthenticationPrincipal%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%ED%9A%8C%EC%9B%90-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C/)
 
 
 **N+1 쿼리 문제 해결을 위한 고민**
-> ➡️ [상세설명](https://kimcno3.github.io/f-lab/2022/08/20/N+1-%EC%BF%BC%EB%A6%AC-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0%EC%9D%84-%EC%9C%84%ED%95%9C-%EA%B3%A0%EB%AF%BC.html)
+> ➡️ [상세설명](https://kimcno3.github.io/posts/N+1-%EC%BF%BC%EB%A6%AC-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0%EC%9D%84-%EC%9C%84%ED%95%9C-%EA%B3%A0%EB%AF%BC/)
 
 **Setter를 사용하지 않고 환경변수 호출을 위한 고민**
-> ➡️ [상세설명](https://kimcno3.github.io/f-lab/2022/10/12/Setter%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%98%EC%A7%80-%EC%95%8A%EA%B3%A0-%ED%99%98%EA%B2%BD%EB%B3%80%EC%88%98-%ED%98%B8%EC%B6%9C%EC%9D%84-%EC%9C%84%ED%95%9C-%EA%B3%A0%EB%AF%BC.html)
+> ➡️ [상세설명](https://kimcno3.github.io/posts/Setter%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%98%EC%A7%80-%EC%95%8A%EA%B3%A0-%ED%99%98%EA%B2%BD%EB%B3%80%EC%88%98-%ED%98%B8%EC%B6%9C%EC%9D%84-%EC%9C%84%ED%95%9C-%EA%B3%A0%EB%AF%BC/)
